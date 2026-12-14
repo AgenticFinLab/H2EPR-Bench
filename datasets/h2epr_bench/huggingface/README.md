@@ -43,7 +43,7 @@ configs:
 [![Project Website](https://img.shields.io/badge/Project_Website-Visit-176B70?style=flat-square)](https://agenticfinlab.github.io/H2EPR-Bench/)
 [![Event Explorer](https://img.shields.io/badge/Event_Explorer-Browse-176B70?style=flat-square)](https://huggingface.co/spaces/AgenticFinLab/H2EPR-Bench-Explorer)
 [![FinMycelium System](https://img.shields.io/badge/FinMycelium-System-176B70?style=flat-square)](https://github.com/AgenticFinLab/FinMycelium)
-[![Reference EPGs (Gated)](https://img.shields.io/badge/Reference_EPGs-Gated-176B70?style=flat-square)](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold)
+[![Reference EPGs](https://img.shields.io/badge/Reference_EPGs-3%2C000_graphs-176B70?style=flat-square)](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold)
 [![Release Repository](https://img.shields.io/badge/Release_Repository-Source-176B70?style=flat-square)](https://github.com/AgenticFinLab/H2EPR-Bench)
 
 # H²EPR-Bench
@@ -127,7 +127,7 @@ views and one public FinMycelium Draft EPG per event.
 
 The public Draft EPGs support exploration and method development. Official
 benchmark scoring uses the expert-finalized EPGs in the
-[gated reference repository](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold).
+[public reference repository](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold).
 
 ## Load with 🤗 Datasets
 

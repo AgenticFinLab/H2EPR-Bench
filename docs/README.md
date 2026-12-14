@@ -9,7 +9,7 @@ communication briefs.
 
 | Document | Purpose |
 | --- | --- |
-| [Repository identity](repository-identity.md) | Defines the roles and source-of-truth boundaries of the GitHub repository, public Dataset, gated Reference EPGs, Explorer, and FinMycelium. |
+| [Repository identity](repository-identity.md) | Defines the roles and source-of-truth boundaries of the GitHub repository, public Dataset, Reference EPGs, Explorer, and FinMycelium. |
 | [Public resource links](public-resource-links.md) | Defines canonical reader-facing labels, URLs, button behavior, and public-access boundaries. |
 | [Public release process](release-process.md) | Describes review, validation, publication, rollback, and release-receipt requirements. |
 | [Figure descriptions (Chinese)](图片描述.md) | Records the intended messages of the current website figures and use-case visuals. |

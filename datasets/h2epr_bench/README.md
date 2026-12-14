@@ -3,7 +3,7 @@
 [Project Website](https://agenticfinlab.github.io/H2EPR-Bench/) ·
 [Event Explorer](https://huggingface.co/spaces/AgenticFinLab/H2EPR-Bench-Explorer) ·
 [FinMycelium System](https://github.com/AgenticFinLab/FinMycelium) ·
-[Reference EPGs (Gated)](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold) ·
+[Reference EPGs](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold) ·
 [Release Repository](https://github.com/AgenticFinLab/H2EPR-Bench)
 
 This directory maintains the source contract, Dataset Card, and local
@@ -25,7 +25,7 @@ python datasets/h2epr_bench/scripts/validate_release.py /path/to/H2EPR-Bench
 ```
 
 The command is local-only: it takes an explicit Dataset root, performs no
-download or upload, and never opens the gated Gold repository. It checks the
+download or upload, and never opens the Gold repository. It checks the
 five frozen viewer mirrors, joined identity and count invariants, stage-level
 closure, the 3,000 direct Draft paths, the source-hash registry, the aggregate
 JSONL, Draft identities and hashes, and release-tree integrity.
@@ -43,7 +43,7 @@ from event metadata.
 
 The public Dataset includes one sanitized FinMycelium Draft EPG per event.
 Expert-finalized EPGs used for official scoring are available through the
-gated Hugging Face companion.
+public Hugging Face companion.
 
 Code in this directory is Apache-2.0. The released Dataset, documentation,
 and content are CC BY-NC 4.0; see the repository licensing notice.

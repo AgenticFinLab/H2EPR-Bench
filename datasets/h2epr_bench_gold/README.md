@@ -8,7 +8,7 @@
 
 This directory provides the public schema and offline document validator for
 H²EPR-Bench reference EPGs. The expert-finalized collection is hosted in the
-manual-gated Hugging Face companion,
+public Hugging Face companion,
 `AgenticFinLab/H2EPR-Bench-Gold`; the included synthetic fixture demonstrates
 the interface without reproducing a benchmark record.
 

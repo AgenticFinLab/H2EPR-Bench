@@ -9,7 +9,6 @@ tags:
 - event-process-reconstruction
 - evidence-grounded
 - graph-structured-data
-- gated
 - official-scoring-target
 size_categories:
 - 1K<n<10K
@@ -32,7 +31,7 @@ configs:
 
 # H²EPR-Bench Reference EPGs
 
-This gated companion contains the 3,000 expert-finalized reference EPGs used
+This public dataset contains the 3,000 expert-finalized reference EPGs used
 for official H²EPR-Bench scoring. Together, they provide a consistent
 medium-granularity view of every benchmark event.
 
@@ -51,7 +50,7 @@ agent–expert verification, expert adjudication, and final sign-off.
 | Relation and mechanism-path records | 27,858 |
 | Evidence-support edges | 68,153 |
 | Domains / categories | 6 / 26 |
-| Access | Gated; available upon request |
+| Access | Public download, no account required |
 
 ## Reference graph composition
 
@@ -66,7 +65,7 @@ capturing both process structure and source-level traceability.
 
 | Asset | Role |
 |---|---|
-| [`gold_catalog.parquet`](data/gold_catalog.parquet) | Gated 3,000-event index |
+| [`gold_catalog.parquet`](data/gold_catalog.parquet) | 3,000-event index |
 | [`gold_reference_summary.parquet`](data/gold_reference_summary.parquet) | Viewer-friendly component-count summary |
 | [`gold_reference_medium.jsonl`](data/gold_reference_medium.jsonl) | Canonical 3,000-reference JSONL |
 | [`gold_events/`](gold_events/) | Per-event reference EPG files |
@@ -78,16 +77,17 @@ capturing both process structure and source-level traceability.
 
 ## Access and intended use
 
-Request access for benchmark scoring, independent reproduction, or controlled
-audit of reported H²EPR-Bench results. The
+Download the reference EPGs directly for scoring, replication, or audit.
+Keep them separate from model inputs during evaluation. The
 [public Dataset](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench)
 and [Event Explorer](https://huggingface.co/spaces/AgenticFinLab/H2EPR-Bench-Explorer)
 provide the event catalog, public Draft EPGs, stage views, and representative
 timelines for open exploration.
 
-Access is reviewed manually to preserve the benchmark's evaluation setting.
-
 ## Loading tabular configs
+
+Both tables retain the original split name `gated` for compatibility.
+No login or approval is required.
 
 ```python
 from datasets import load_dataset
@@ -100,7 +100,7 @@ gold_summary = load_dataset(
 )
 ```
 
-Approved users can retrieve controlled files with `huggingface_hub`:
+Download all 3,000 reference graphs as a single JSONL file:
 
 ```python
 from huggingface_hub import hf_hub_download

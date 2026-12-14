@@ -72,7 +72,7 @@ class PublicResourceLinkTests(unittest.TestCase):
                 "public_dataset": "Public Dataset",
                 "explorer": "Event Explorer",
                 "finmycelium": "FinMycelium System",
-                "gated_gold": "Reference EPGs (Gated)",
+                "gated_gold": "Reference EPGs",
             },
         )
 

@@ -14,7 +14,7 @@ The canonical reader-facing names are:
 2. `Event Explorer` (or the action label `Explore Events`) for interactive browsing;
 3. `Public Dataset` for the 3,000-event distribution;
 4. `FinMycelium System` for the multi-agent reconstruction system;
-5. `Reference EPGs (Gated)` for the controlled scoring references; and
+5. `Reference EPGs` for the public scoring references; and
 6. `Release Repository` for the canonical public source monorepo.
 
 `Code` and `GitHub` are not used as standalone labels for the release
@@ -43,7 +43,7 @@ reviewed URL.
 - GitHub and Hugging Face README files use one compact flat-square badge style
   and one color. Badge alternative text remains the complete destination name.
 - The Explorer sidebar uses full-width native Streamlit link buttons. Dataset
-  and system links precede the controlled reference-access and release-source
+  and system links precede the reference and release-source
   links.
 - External links use descriptive accessible names. A destination must not be
   mislabeled; in particular, the monorepo is `Release Repository`, not `Code`,
@@ -60,4 +60,4 @@ source. Publication is blocked while that revision is unbound.
 
 The Hugging Face card sources tracked in this monorepo are public metadata
 only. The Gold card source contains no Gold record and creates no mechanism for
-accessing gated content.
+automatically downloading reference records.

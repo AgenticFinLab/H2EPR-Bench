@@ -58,7 +58,7 @@ REQUIRED_TEXT = [
     "Public Dataset",
     "Benchmark Results",
     "FinMycelium System",
-    "Reference EPGs (Gated)",
+    "Reference EPGs",
     "Release Repository",
     'class="icon-sprite"',
     'id="icon-explore"',
