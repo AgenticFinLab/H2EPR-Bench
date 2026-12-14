@@ -10,7 +10,7 @@ Date: 2026-08-14
 | Protected integration branch | `main` |
 | GitHub Pages project site | `https://agenticfinlab.github.io/H2EPR-Bench/` |
 | Public Dataset distribution | `AgenticFinLab/H2EPR-Bench` on Hugging Face |
-| Manual-gated reference distribution | `AgenticFinLab/H2EPR-Bench-Gold` on Hugging Face |
+| Public reference distribution | `AgenticFinLab/H2EPR-Bench-Gold` on Hugging Face |
 | Explorer runtime distribution | `AgenticFinLab/H2EPR-Bench-Explorer` on Hugging Face |
 | Multi-agent reconstruction system | `AgenticFinLab/FinMycelium` on GitHub |
 | Research group website | `https://agenticfinlab.github.io/` |
@@ -31,7 +31,7 @@ the paper remains forthcoming.
   contracts/validators, and public-safe reference schema/interface source.
 - The public Hugging Face Dataset owns the released tables and Draft EPG
   artifacts. Source code fixes do not silently create a new Dataset revision.
-- The gated Hugging Face companion owns real reference EPGs. No real Gold or
+- The Gold repository on Hugging Face owns real reference EPGs. No real Gold or
   evidence record is copied into this repository or ordinary CI.
 - The Explorer Space runs an explicitly reviewed subtree promoted from this
   monorepo only after separate deployment authorization and runtime testing.

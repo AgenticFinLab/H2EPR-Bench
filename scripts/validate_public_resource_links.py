@@ -62,7 +62,7 @@ EXPECTED_RESOURCE_LABELS = {
     "public_dataset": "Public Dataset",
     "explorer": "Event Explorer",
     "finmycelium": "FinMycelium System",
-    "gated_gold": "Reference EPGs (Gated)",
+    "gated_gold": "Reference EPGs",
 }
 
 EXPECTED_CARD_SCOPES = {

@@ -77,12 +77,12 @@ it does not modify or re-upload Dataset records.
 The public monorepo publishes no Gold-record workflow. It maintains only the
 already-public reference schema, a local document validator, boundary
 documentation, and visibly synthetic tests. Real reference EPGs, evidence,
-adjudication artifacts, access review, and gated publication remain in a
-separate protected process.
+and adjudication artifacts are managed separately. The public Gold release
+is distributed on Hugging Face.
 
 The already-public Gold Card source is tracked at
 `datasets/h2epr_bench_gold/huggingface/README.md`. Updating that README must not
-read, download, validate, or rewrite any gated record.
+read, download, validate, or rewrite any reference record.
 
 ## 6. Release receipt
 
@@ -97,4 +97,4 @@ Every downstream promotion records:
 - outstanding canary/staging cleanup.
 
 No release step uses force push, history rewrite, hidden reconstruction from a
-developer worktree, or automatic access to gated records.
+developer worktree, or automatic access to reference records.

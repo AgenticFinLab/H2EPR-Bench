@@ -51,9 +51,9 @@
     },
     {
       "id": "gated_gold",
-      "label": "Reference EPGs (Gated)",
+      "label": "Reference EPGs",
       "url": "https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold",
-      "role": "Manual-gated reference EPG distribution for official scoring",
+      "role": "Public reference EPG distribution for official scoring",
       "tier": "secondary"
     }
   ],
@@ -106,7 +106,7 @@
       "explorer": "Explore Events",
       "public_dataset": "Public Dataset",
       "finmycelium": "FinMycelium System",
-      "gated_gold": "Reference EPGs (Gated)",
+      "gated_gold": "Reference EPGs",
       "release_repository": "Release Repository"
     },
     "github_readme": {
@@ -114,13 +114,13 @@
       "public_dataset": "Public Dataset",
       "explorer": "Event Explorer",
       "finmycelium": "FinMycelium System",
-      "gated_gold": "Reference EPGs (Gated)"
+      "gated_gold": "Reference EPGs"
     },
     "public_dataset_card": {
       "website": "Project Website",
       "explorer": "Event Explorer",
       "finmycelium": "FinMycelium System",
-      "gated_gold": "Reference EPGs (Gated)",
+      "gated_gold": "Reference EPGs",
       "release_repository": "Release Repository"
     },
     "gold_card": {
@@ -155,7 +155,7 @@
         "revision": "6156a6bb3b838143401cb3e5709f708e5d6e802c",
         "readme_sha256": "3ae76cda350945f5d1cad508dc3bf5648e0ecdea500b56cd99ba05bac8dbf692"
       },
-      "source_readme_sha256": "040889e25460bc038ca1ff2622ed9fd9229121bacab9c8f53f9ad64b71c600bd",
+      "source_readme_sha256": "4321ab2df02189607bb72fa4f261b5aabc69c27e7f11b704eda148fd21e97050",
       "change_scope": "public_presentation_polish"
     },
     "gold_card": {
@@ -167,7 +167,7 @@
         "revision": "aee3792af5e266ced65c44b8c3736436d62edf28",
         "readme_sha256": "c8d639cdcd93dc63b507075f7fff17f8b5bddb0228cd0fca7f02e33a090065a2"
       },
-      "source_readme_sha256": "1ce2a551fe1d8f48cf3db5a7cc6f78ab03062f63e5f29d47b987b273f461ff6b",
+      "source_readme_sha256": "63800a62478a2936db7babf7a9531fe8e9c932dfce7bef60ef4245d2e7b53f94",
       "change_scope": "reference_presentation_polish"
     },
     "explorer_card": {

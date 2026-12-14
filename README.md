@@ -4,7 +4,7 @@
 [![Public Dataset](https://img.shields.io/badge/Public_Dataset-3%2C000_events-176B70?style=flat-square)](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench)
 [![Event Explorer](https://img.shields.io/badge/Event_Explorer-Browse-176B70?style=flat-square)](https://huggingface.co/spaces/AgenticFinLab/H2EPR-Bench-Explorer)
 [![FinMycelium System](https://img.shields.io/badge/FinMycelium-System-176B70?style=flat-square)](https://github.com/AgenticFinLab/FinMycelium)
-[![Reference EPGs (Gated)](https://img.shields.io/badge/Reference_EPGs-Gated-176B70?style=flat-square)](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold)
+[![Reference EPGs](https://img.shields.io/badge/Reference_EPGs-3%2C000_graphs-176B70?style=flat-square)](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold)
 
 **An Evidence-Traceable Benchmark for Event-Process Reconstruction**
 
@@ -72,11 +72,11 @@ faithful and where the event process breaks down.
 | [Public Dataset](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench) | Load the event catalog, stage tables, graph summaries, and 3,000 public Draft EPGs. |
 | [Event Explorer](https://huggingface.co/spaces/AgenticFinLab/H2EPR-Bench-Explorer) | Search events, inspect timelines, and open event-level graph artifacts. |
 | [FinMycelium System](https://github.com/AgenticFinLab/FinMycelium) | Explore the multi-agent system used to construct Draft EPGs. |
-| [Reference EPGs (Gated)](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold) | Request the expert-finalized references used for official scoring. |
+| [Reference EPGs](https://huggingface.co/datasets/AgenticFinLab/H2EPR-Bench-Gold) | Download the expert-finalized references used for official scoring. |
 
 The public Dataset includes one sanitized FinMycelium Draft EPG for every
 event. Official benchmark scoring uses the expert-finalized reference EPGs in
-the gated companion repository.
+the public Gold repository.
 
 ## Quick start
 
